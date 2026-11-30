@@ -1,6 +1,6 @@
 // =============================================================================
 // PERTEMUAN 3: OBJECT (BAB 6)
-// File    : 04_array-of-object.ts (Ref: Slide 18)
+// File    : 04_array-of-object.ts (Ref: Slide 10)
 // Topik   : Array of Objects - Pola Data Standar Industri
 // Kaitan  : SLIDE PALING KRUSIAL! Strukturnya 100% identik dengan database
 //           'daftarTugas: Tugas[]' dan fungsi 'tampilkanSemua()' di Final Project.

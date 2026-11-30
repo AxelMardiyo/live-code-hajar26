@@ -1,6 +1,6 @@
 // =============================================================================
 // PERTEMUAN 3: OBJECT (BAB 6)
-// File    : 02_type-alias.ts (Ref: Slide 07)
+// File    : 02_type-alias.ts (Ref: Slide 05)
 // Topik   : Blueprint Data - Type Alias vs Object Literal
 // Kaitan  : Konsep wajib untuk memahami deklarasi 'type Prioritas' dan
 //           'type Tugas' yang menjadi inti struktur data Final Project Task Tracker!

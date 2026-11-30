@@ -1,6 +1,6 @@
 // =============================================================================
 // PERTEMUAN 3: OBJECT (BAB 6)
-// File    : 05_filter-map-object.ts (Ref: Slide 19)
+// File    : 05_filter-map-object.ts (Ref: Slide 11)
 // Topik   : Pemrosesan Koleksi - Kombinasi filter() dan map() pada Objek
 // Kaitan  : Menghubungkan materi Array P2 dengan Object P3.
 //           Langsung terpakai pada TODO 4 (filter prioritas) & TODO 5 (statistik progres).

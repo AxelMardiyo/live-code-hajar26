@@ -1,6 +1,6 @@
 // =============================================================================
 // PERTEMUAN 3: OBJECT (BAB 6)
-// File    : 03_mengubah-property.ts (Ref: Slide 11)
+// File    : 03_mengubah-property.ts (Ref: Slide 07)
 // Topik   : Mengubah Property & Mutabilitas pada Variabel 'const'
 // Kaitan  : Mencegah kebingungan siswa saat mengubah status
 //           'tugas.isSelesai = true' di TODO 3 Final Project.

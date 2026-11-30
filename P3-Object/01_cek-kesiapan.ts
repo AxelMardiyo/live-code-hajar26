@@ -1,6 +1,6 @@
 // =============================================================================
 // PERTEMUAN 3: OBJECT (BAB 6)
-// File    : 01_cek-kesiapan.ts (Ref: Slide 04)
+// File    : 01_cek-kesiapan.ts (Ref: Slide 03)
 // Topik   : Cek Kesiapan - Object Pertamamu
 // Kaitan  : Pemanasan struktur key-value pair dan verifikasi kompilasi di terminal.
 //           Dasar sebelum memodelkan entitas Tugas di Final Project.
